@@ -1,0 +1,20 @@
+name: env_isage
+channels:
+  - defaults
+  - conda-forge
+  - pytorch
+dependencies:
+  - python=3.11
+  - numpy
+  - pytorch
+  - torchvision
+  - torchaudio
+  - matplotlib
+  - scikit-learn
+  - sphinx_rtd_theme
+  - pip
+  - pip:
+      - requests
+      - pyyaml
+      - sympy
+      - PyQt6
